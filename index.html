@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="game-container">
+        <h1>SNAKE GAME</h1>
+
+        <div class="score">
+            Score : <span id="score">0</span>
+            High : <span id="highScore">0</span>
+        </div>
+        <div class="level-select">
+            Niveau :
+            <select  id="levelSelect">
+                <option value="facile">Facile</option>
+                <option value="moyen">Moyen</option>
+                <option value="difficile">Difficile</option>
+            </select>
+
+        </div>
+
+        <canvas id="game" width="400" height="360"></canvas>
+        <div class="buttons">
+            <button id="startBtn">Start</button>
+            <button id="pauseBtn">Pause</button>
+        </div>
+        <!--Mobile controls-->
+        <div class="controls">
+            <button type="button" data-dir="UP">W</button>
+            <div>                   
+                <button type="button" data-dir="LEFT">A</button>
+                <button type="button" data-dir="RIGHT">D</button>
+            </div>
+            <button type="button" data-dir="DOWN">S</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
